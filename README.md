@@ -21,7 +21,7 @@
 
 **The Discord bot that keeps track of factions on roleplay servers.**
 
-<a href="https://fraktionmanager.com/en"><img src="assets/fraktion-manager.jpg" alt="Fraktion Manager website with a faction list in Discord" width="100%"></a>
+<a href="https://fraktionmanager.com/en"><img src="assets/fraktion-manager.jpg" alt="Home page of the Fraktion Manager website" width="100%"></a>
 
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ffraktionmanager.com%2Fapi%2Fstats&query=%24.serverCount&label=Discord%20servers&style=for-the-badge&color=E50914&labelColor=1f1f23&cacheSeconds=3600" alt="Live number of Discord servers">
